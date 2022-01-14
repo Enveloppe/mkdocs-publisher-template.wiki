@@ -30,3 +30,7 @@ Don't forget to commit and push!
 # 3. Update the script
 
 The simplest way to update the script is using pip : `pip install obs2mk --upgrade`
+
+# 4. The script crash with YAML error.
+
+The YAML error is not on my side, but on yours. You need to fix the front matter of the error's file. To accomplish that, you can use a YAML validator/linter, as : https://jsonformatter.org/yaml-validator
